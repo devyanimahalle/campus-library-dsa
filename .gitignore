@@ -1,0 +1,12 @@
+# Compiled Windows executables
+*.exe
+
+# Compiled Linux/WSL binaries (if you compile inside WSL)
+library
+
+# Compiled object files
+*.o
+*.obj
+
+# VS Code local workspace settings
+.vscode/
